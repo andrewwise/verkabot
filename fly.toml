@@ -11,6 +11,9 @@ primary_region = 'ams'
 # Discord bot worker: no HTTP service, so Fly runs the machine continuously
 # (no proxy-driven auto stop/start). Command comes from the Dockerfile CMD.
 
+[processes]
+  worker = "ruby lib/bot.rb"
+
 [[vm]]
   memory = '256mb'
   cpu_kind = 'shared'
