@@ -1,11 +1,11 @@
 # Use the official Ruby image as the base image
-FROM ruby:2.7
+FROM ruby:4.0.10
 
 # Set the working directory inside the container
 WORKDIR /app
 
 # Copy the Gemfile and Gemfile.lock into the container
-COPY Gemfile Gemfile.lock ./
+COPY Gemfile Gemfile.lock .ruby-version ./
 
 # Install the dependencies
 RUN bundle install

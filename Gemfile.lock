@@ -31,6 +31,7 @@ GEM
     dotenv (3.1.8)
     drb (2.2.3)
     event_emitter (0.2.6)
+    ffi (1.17.2)
     ffi (1.17.2-x86_64-linux-gnu)
     http-accept (1.7.0)
     http-cookie (1.0.8)
@@ -42,11 +43,14 @@ GEM
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
     mime-types-data (3.2025.0805)
-    minitest (5.25.5)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     mutex_m (0.3.0)
     netrc (0.11.0)
     opus-ruby (1.0.1)
       ffi
+    prism (2.1.0-x86_64-linux-gnu)
     rest-client (2.1.0)
       http-accept (>= 1.7.0, < 2.0)
       http-cookie (>= 1.0.2, < 2.0)
@@ -73,5 +77,8 @@ DEPENDENCIES
   dotenv
   yt (~> 0.32.0)
 
+RUBY VERSION
+  ruby 4.0.10
+
 BUNDLED WITH
-   2.7.1
+  4.0.20
