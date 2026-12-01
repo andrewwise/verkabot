@@ -4,7 +4,7 @@
 #
 
 app = 'verkabot'
-primary_region = 'iad'
+primary_region = 'ams'
 
 [build]
 [http_service]
